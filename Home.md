@@ -1,5 +1,7 @@
 ## Useful links
 - [GCP Service Airflow Integration](https://docs.google.com/document/d/1FzlryrrqsZOkitLpSOPvtNazbJiNDYp6mMtcCqEER4o/edit?usp=sharing])
+- [Airflow DevList](https://lists.apache.org/list.html?dev@airflow.apache.org)
+- [Airflow JIRA] (https://issues.apache.org/jira/projects/AIRFLOW/issues)
 
 ## Operators
 ### airflow/operators

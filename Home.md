@@ -1,8 +1,9 @@
-Welcome to the airflow wiki!
+## Useful links
+- [GCP Service Airflow Integration](https://docs.google.com/document/d/1FzlryrrqsZOkitLpSOPvtNazbJiNDYp6mMtcCqEER4o/edit?usp=sharing])
 
-# operators
-## airflow/operators
-## airflow/contrib/operators
+## Operators
+### airflow/operators
+### airflow/contrib/operators
 -  airflow.contrib.operators.gcp_vision_operator
 -  airflow.contrib.operators.gcs_operator
 -  airflow.contrib.operators.bigquery_to_bigquery
@@ -36,16 +37,16 @@ Welcome to the airflow wiki!
 -  airflow.contrib.operators.gcp_text_to_speech_operator
 -  airflow.contrib.operators.file_to_gcs
 -  airflow.contrib.operators.gcp_cloud_build_operator
-# sensors
-## airflow/sensors
-## airflow/contrib/sensors
+## Sensors
+### airflow/sensors
+### airflow/contrib/sensors
 -  airflow.contrib.sensors.bigquery_sensor
 -  airflow.contrib.sensors.gcs_sensor
 -  airflow.contrib.sensors.gcp_transfer_sensor
-# hooks
-## airflow/hooks
+## Hooks
+### airflow/hooks
 -  airflow.hooks.http_hook
-## airflow/contrib/hooks
+### airflow/contrib/hooks
 -  airflow.contrib.hooks.gcp_video_intelligence_hook
 -  airflow.contrib.hooks.bigquery_hook
 -  airflow.contrib.hooks.gcp_speech_to_text_hook
